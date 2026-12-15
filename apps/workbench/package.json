@@ -1,0 +1,11 @@
+{
+  "name": "@mw/workbench",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "The Modernization Workbench UI: repo analysis, migration plans, diff review, audit reports",
+  "scripts": {
+    "test": "node --test",
+    "build": "echo 'build step lands with the first UI ticket (MW-0xx)'"
+  }
+}

@@ -1,0 +1,5 @@
+[package]
+name = "mw-transform"
+version.workspace = true
+edition.workspace = true
+description = "Deterministic source-to-source transformation rules"

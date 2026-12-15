@@ -1,0 +1,10 @@
+[package]
+name = "mw-engine"
+version.workspace = true
+edition.workspace = true
+description = "Migration engine: plans and runs legacy modernization jobs"
+
+[dependencies]
+mw-parsers = { path = "../parsers" }
+mw-transform = { path = "../transform" }
+mw-verify = { path = "../verify" }

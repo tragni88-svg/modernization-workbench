@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/engine",
+    "crates/parsers",
+    "crates/transform",
+    "crates/verify",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+license = "MIT"
+
+[workspace.dependencies]
+thiserror = "2"

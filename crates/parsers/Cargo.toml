@@ -1,0 +1,5 @@
+[package]
+name = "mw-parsers"
+version.workspace = true
+edition.workspace = true
+description = "Language front ends for COBOL, Java, TypeScript, and C#"

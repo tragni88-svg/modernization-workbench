@@ -1,0 +1,14 @@
+{
+  "name": "modernization-workbench",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI-native legacy modernization platform: analysis, transformation, verification, audit.",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "pnpm -r --if-present test",
+    "build": "pnpm -r --if-present build"
+  }
+}

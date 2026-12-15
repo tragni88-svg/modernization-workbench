@@ -1,0 +1,5 @@
+[package]
+name = "mw-verify"
+version.workspace = true
+edition.workspace = true
+description = "Equivalence checks and diff reporting for migrated code"
