@@ -4,7 +4,7 @@ Phase 0 gate: **by Friday, December 18, one ticket travels from spec to merge wi
 
 | ID | Title | Owner (Cue) | Reviewer | Executor | Status |
 |---|---|---|---|---|---|
-| MW-001 | PRD-001: Repo Analysis screen | Compass | Blueprint, Lens | Compass | Ready |
+| MW-001 | PRD-001: Repo Analysis screen | Compass | Blueprint, Lens | Forge | In progress |
 | MW-002 | ADR-0002: parser interface contract | Blueprint | William (Board) | Blueprint | Ready |
 | MW-003 | Delivery loop + first change (COBOL division detector) | Forge | Shield | Trae (worker) | Ready |
 | MW-004 | Repo Analysis screen spec | Lens | Compass | Lens | Ready |

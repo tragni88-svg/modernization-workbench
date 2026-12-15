@@ -12,3 +12,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `CONTRIBUTING.md` with project operating rules.
 - COBOL division detector in `crates/parsers`.
 - Unit tests for COBOL division detection.
+- `specs/PRD-001-repo-analysis.md` defining the Repo Analysis screen.
