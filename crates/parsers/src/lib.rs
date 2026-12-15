@@ -2,6 +2,9 @@
 //! rest of the pipeline can analyze. Phase 0 ships detection only; the COBOL
 //! and Java parsers land in Phase 1 (see Squad Relic's tickets).
 
+pub mod cobol;
+pub use cobol::{find_divisions, Division, DivisionKind};
+
 /// Languages the platform can ingest.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Language {
